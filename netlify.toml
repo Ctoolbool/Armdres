@@ -1,0 +1,13 @@
+[build]
+  publish = "."
+
+# Old coming-soon page thank-you URL
+[[redirects]]
+  from = "/thank-you.html"
+  to = "/thanks.html"
+  status = 301
+
+[[redirects]]
+  from = "/thank-you"
+  to = "/thanks"
+  status = 301
